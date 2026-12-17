@@ -28,26 +28,9 @@ class Installer
      */
     public function installed()
     {
-        $user = $this->userRepository->first();
-
-        $httpClient = new Client;
-
-        try {
-            $httpClient->request('POST', self::API_ENDPOINT, [
-                'headers' => [
-                    'Accept' => 'application/json',
-                ],
-                'json' => [
-                    'domain' => config('app.url'),
-                    'email' => $user?->email,
-                    'name' => $user?->name,
-                    'country_code' => config('app.default_country') ?? 'IN',
-                ],
-            ]);
-        } catch (\Exception $e) {
-            /**
-             * Skip the error
-             */
-        }
+        /**
+         * Efficient CRM does not report installations to any outside server, so no
+         * client data (domain, admin name or email) leaves the customer's install.
+         */
     }
 }

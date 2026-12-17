@@ -4,6 +4,10 @@ This changelog consists of the bug & security fixes and new features being inclu
 
 ## **v2.2.9 (Upcoming)**
 
+* [feature] Rebranded the CRM as Efficient CRM by Efficient ERP Limited: new logos and favicon, product name in every language, and footer, help page and installer links pointing to efficienterp.com.
+
+* [security] Stopped the installer from sending the admin's name, email and domain to an outside server, and the image cache from fetching a logo from one.
+
 * #2798[fixed] Fixed the dashboard open leads by stages chart including leads from other pipelines when a pipeline is selected.
 
 * #2771[fixed] Fixed the city missing from the billing and shipping addresses on quote PDFs.

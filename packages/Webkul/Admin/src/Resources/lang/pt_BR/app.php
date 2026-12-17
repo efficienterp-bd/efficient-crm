@@ -2304,17 +2304,17 @@ return [
     'help' => [
         'index' => [
             'title' => 'Ajuda e recursos',
-            'description' => 'Tudo o que você precisa para aproveitar ao máximo o Krayin Admin — hospedagem, suporte e serviços profissionais, além de extensões e documentação para desenvolvedores.',
+            'description' => 'Tudo o que você precisa para aproveitar ao máximo o Efficient CRM — hospedagem, suporte e serviços profissionais, além de extensões e documentação para desenvolvedores.',
             'contact-us' => 'Fale conosco',
             'view-all' => 'Ver tudo',
             'still-need-help-title' => 'Ainda precisa de ajuda?',
-            'still-need-help-description' => 'Fale com a equipe Krayin sobre hospedagem, desenvolvimento personalizado ou qualquer outra coisa.',
+            'still-need-help-description' => 'Fale com a equipe Efficient CRM sobre hospedagem, desenvolvimento personalizado ou qualquer outra coisa.',
 
             'services' => [
                 'title' => 'Serviços e recursos',
                 'cloud-hosting' => [
                     'title' => 'Hospedagem na nuvem',
-                    'description' => 'Hospedagem na nuvem gerenciada e econômica — experimente e coloque o Krayin na nuvem em minutos, totalmente otimizado e escalável.',
+                    'description' => 'Hospedagem na nuvem gerenciada e econômica — experimente e coloque o Efficient CRM na nuvem em minutos, totalmente otimizado e escalável.',
                 ],
                 'support' => [
                     'title' => 'Suporte e manutenção',
@@ -2322,7 +2322,7 @@ return [
                 ],
                 'extensions' => [
                     'title' => 'Extensões',
-                    'description' => 'Navegue por complementos oficiais e da comunidade para ampliar o Krayin com novos conectores, canais e recursos.',
+                    'description' => 'Navegue por complementos oficiais e da comunidade para ampliar o Efficient CRM com novos conectores, canais e recursos.',
                 ],
             ],
 
@@ -2338,14 +2338,14 @@ return [
                 ],
                 'api-docs' => [
                     'title' => 'Documentação da API',
-                    'description' => 'Referência completa da API REST com endpoints, autenticação e exemplos para integrar o Krayin ao seu stack.',
+                    'description' => 'Referência completa da API REST com endpoints, autenticação e exemplos para integrar o Efficient CRM ao seu stack.',
                 ],
             ],
 
             'community' => [
                 'forums' => [
                     'title' => 'Fóruns da comunidade',
-                    'description' => 'Conecte-se com milhares de outros usuários e desenvolvedores do Krayin para compartilhar dicas e resolver problemas.',
+                    'description' => 'Conecte-se com milhares de outros usuários e desenvolvedores do Efficient CRM para compartilhar dicas e resolver problemas.',
                     'link' => 'Participe da comunidade',
                 ],
                 'tutorials' => [

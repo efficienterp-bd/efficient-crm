@@ -31,13 +31,10 @@ class ImageCacheController
      */
     public function getImage($filename)
     {
-        try {
-            $content = Cache::remember('krayin-logo', 10080, function () {
-                return $this->getImageFromUrl(self::KRAYIN_LOGO);
-            });
-        } catch (\Exception $e) {
-            $content = '';
-        }
+        /**
+         * Serve the bundled Efficient CRM logo instead of fetching one from an outside server.
+         */
+        $content = @file_get_contents(__DIR__.'/../../Resources/assets/images/krayin-logo.svg') ?: '';
 
         return $this->buildResponse($content);
     }
